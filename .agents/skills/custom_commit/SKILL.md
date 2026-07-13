@@ -1,5 +1,5 @@
 ---
-name: custom_commit
+name: commit
 description: 사용자가 "/commit"을 입력했을 때 동작하는 커밋 메시지 자동 생성 및 검수/실행 스킬입니다.
 ---
 
